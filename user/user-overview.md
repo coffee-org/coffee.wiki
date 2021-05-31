@@ -1,10 +1,8 @@
-# User Guide Overview {#page_user_overview}
+# User Guide Overview
 
-The entire C code is compiled into a single executable :
+coffee uses scripts to carry out the main steps of coronagraph design. Most scripts create a milk session within wich coffee functions are executed.
+Check milk user guide for details about the milk command line interface.
 
-	./bin/<packagename>
 
-Running the executable starts a command line interface (CLI) prompt from which all functions can be launched.
 
-The source code is organized in modules. A module included C code and documentation. It may also include data files and extended documentation. Run `m?` in the CLI prompt to list modules.
  
