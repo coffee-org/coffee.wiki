@@ -4,5 +4,5 @@ coffee uses scripts to carry out the main steps of coronagraph design. Most scri
 Check milk user guide for details about the milk command line interface.
 
 
-
+The top level script is coffee-runPIAACMCdesign.
  

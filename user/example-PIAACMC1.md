@@ -1,5 +1,8 @@
 # Example PIAACMC design
 
+
+## Set up example configuration
+
 Choose example design parameters :
 
 	$ coffee-runPIAACMCdesign -e 0
@@ -7,6 +10,11 @@ Choose example design parameters :
 Check current settings/configuration :
 
 	$ coffee-run -h
+
+The following files and directories should appear:
+
+- **pup_2048.fits** Input pupil
+- **conf** Directory, containing text files for relevant design parameters
 
 
 ## Step 1
@@ -31,6 +39,8 @@ Results:
     FLUX  10      1541.0586 0.003348
 
 	[0] Total light in scoring field = 4.1722e+07, peak PSF = -1, SCOTINGTOTAL = 2436   -> Average contrast = 8.08222e-08
+
+
 
 ## Step 2
 
